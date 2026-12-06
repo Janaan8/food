@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T05:49:00+00:00",
+  "updated": "2026-12-06T14:15:58+00:00",
   "items": [
     {
       "key": "gehakt",
@@ -40,7 +40,7 @@
       "title": "AH Rundergehakt",
       "size": "500 g",
       "price": 5.31,
-      "bonusPrice": 4.49,
+      "bonusPrice": null,
       "isBonus": true,
       "mechanism": "VOOR 4.49",
       "houdbaar": false
@@ -64,7 +64,7 @@
       "price": 4.99,
       "bonusPrice": 3.99,
       "isBonus": true,
-      "mechanism": "1 euro korting",
+      "mechanism": "1 EURO KORTING",
       "houdbaar": false
     },
     {
@@ -436,7 +436,7 @@
       "title": "AH Avocado eetrijp",
       "size": "2 stuks",
       "price": 3.19,
-      "bonusPrice": 2.19,
+      "bonusPrice": null,
       "isBonus": true,
       "mechanism": "VOOR 2.19",
       "houdbaar": false
