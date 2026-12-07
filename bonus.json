@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:15:58+00:00",
+  "updated": "2026-12-07T16:46:28+00:00",
   "items": [
     {
       "key": "gehakt",
@@ -41,8 +41,8 @@
       "size": "500 g",
       "price": 5.31,
       "bonusPrice": null,
-      "isBonus": true,
-      "mechanism": "VOOR 4.49",
+      "isBonus": false,
+      "mechanism": null,
       "houdbaar": false
     },
     {
@@ -62,9 +62,9 @@
       "title": "AH Scharrel kipdijfilet reepjes",
       "size": "350 g",
       "price": 4.99,
-      "bonusPrice": 3.99,
-      "isBonus": true,
-      "mechanism": "1 EURO KORTING",
+      "bonusPrice": null,
+      "isBonus": false,
+      "mechanism": null,
       "houdbaar": false
     },
     {
@@ -168,17 +168,6 @@
     },
     {
       "key": "mais",
-      "id": 583799,
-      "title": "AH Biologisch Maiskorrels 0% zout toegevoegd",
-      "size": "150 g",
-      "price": 0.99,
-      "bonusPrice": null,
-      "isBonus": false,
-      "mechanism": null,
-      "houdbaar": true
-    },
-    {
-      "key": "mais",
       "id": 800,
       "title": "AH Maiskorrels fris en knapperig",
       "size": "340 g",
@@ -226,7 +215,7 @@
       "id": 162513,
       "title": "AH Zilvervliesrijst",
       "size": "1 kg",
-      "price": 0.94,
+      "price": 1.05,
       "bonusPrice": null,
       "isBonus": false,
       "mechanism": null,
@@ -259,7 +248,7 @@
       "id": 563730,
       "title": "AH Honing vloeibaar mild en zoet",
       "size": "500 g",
-      "price": 2.15,
+      "price": 2.09,
       "bonusPrice": null,
       "isBonus": false,
       "mechanism": null,
@@ -437,8 +426,8 @@
       "size": "2 stuks",
       "price": 3.19,
       "bonusPrice": null,
-      "isBonus": true,
-      "mechanism": "VOOR 2.19",
+      "isBonus": false,
+      "mechanism": null,
       "houdbaar": false
     },
     {
