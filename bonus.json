@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:46:28+00:00",
+  "updated": "2026-12-11T21:49:15+00:00",
   "items": [
     {
       "key": "gehakt",
@@ -40,9 +40,9 @@
       "title": "AH Rundergehakt",
       "size": "500 g",
       "price": 5.31,
-      "bonusPrice": null,
-      "isBonus": false,
-      "mechanism": null,
+      "bonusPrice": 4.49,
+      "isBonus": true,
+      "mechanism": "VOOR 4.49",
       "houdbaar": false
     },
     {
@@ -183,9 +183,9 @@
       "title": "Santa Maria Kruidenmix chili con carne",
       "size": "28 g",
       "price": 1.09,
-      "bonusPrice": null,
-      "isBonus": false,
-      "mechanism": null,
+      "bonusPrice": 0.71,
+      "isBonus": true,
+      "mechanism": "35% korting",
       "houdbaar": true
     },
     {
@@ -194,9 +194,9 @@
       "title": "Santa Maria Kruidenmix burrito",
       "size": "28 g",
       "price": 0.99,
-      "bonusPrice": null,
-      "isBonus": false,
-      "mechanism": null,
+      "bonusPrice": 0.64,
+      "isBonus": true,
+      "mechanism": "35% korting",
       "houdbaar": true
     },
     {
