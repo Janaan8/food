@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T22:11:01+00:00",
+  "updated": "2026-12-20T10:41:19+00:00",
   "items": [
     {
       "key": "gehakt",
@@ -40,7 +40,7 @@
       "title": "AH Rundergehakt",
       "size": "500 g",
       "price": 5.29,
-      "bonusPrice": 4.49,
+      "bonusPrice": null,
       "isBonus": true,
       "mechanism": "VOOR 4.49",
       "houdbaar": false
