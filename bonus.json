@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T10:41:19+00:00",
+  "updated": "2026-12-21T12:47:28+00:00",
   "items": [
     {
       "key": "gehakt",
@@ -41,8 +41,8 @@
       "size": "500 g",
       "price": 5.29,
       "bonusPrice": null,
-      "isBonus": true,
-      "mechanism": "VOOR 4.49",
+      "isBonus": false,
+      "mechanism": null,
       "houdbaar": false
     },
     {
@@ -183,9 +183,9 @@
       "title": "Santa Maria Kruidenmix chili con carne",
       "size": "28 g",
       "price": 1.09,
-      "bonusPrice": 0.71,
-      "isBonus": true,
-      "mechanism": "35% korting",
+      "bonusPrice": null,
+      "isBonus": false,
+      "mechanism": null,
       "houdbaar": true
     },
     {
@@ -194,9 +194,9 @@
       "title": "Santa Maria Kruidenmix burrito",
       "size": "28 g",
       "price": 0.99,
-      "bonusPrice": 0.64,
-      "isBonus": true,
-      "mechanism": "35% korting",
+      "bonusPrice": null,
+      "isBonus": false,
+      "mechanism": null,
       "houdbaar": true
     },
     {
@@ -205,9 +205,9 @@
       "title": "Santa Maria Kruidenmix burrito 3-pack",
       "size": "3 stuks",
       "price": 2.97,
-      "bonusPrice": 1.93,
+      "bonusPrice": 2.67,
       "isBonus": true,
-      "mechanism": null,
+      "mechanism": "10% volume voordeel",
       "houdbaar": true
     },
     {
